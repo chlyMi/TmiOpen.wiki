@@ -3,7 +3,7 @@
 * [首页](home)
 * [介绍](introduction)
 * [公共参数](commParams)
-* [注意事项](tip)
+* [注意事项](precautions)
 
 ## 接口介绍
 
