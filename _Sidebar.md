@@ -1,4 +1,4 @@
 手册
 ` 说明
-    * [[关于|About_US]]
+    * [[关于|Home]]
     * [[测试|Shome-by-JFinal]]
