@@ -1,13 +1,16 @@
 ## 服务介绍
 
-* [公共参数](Home)
+* [首页](home)
+* [介绍](introduction)
+* [公共参数](commParams)
 * [注意事项](tip)
 
 ## 接口介绍
 
 * [创建订单](createOrder)
-* [修改订单(修改，作废)](updateOrder)
-* [订单状态通知](notice)
-* [物流跟踪查询](queryTrack)
+* [修改订单](updateOrder)
+* [取消订单](cancelOrder)
+* [状态通知](updateStatus)
+* [物流跟踪](queryTrack)
 
 
