@@ -8,6 +8,6 @@
 * [创建订单](createOrder)
 * [修改订单(修改，作废)](updateOrder)
 * [订单状态通知](notice)
-* [物流跟踪查询(queryTrack)
+* [物流跟踪查询](queryTrack)
 
 
