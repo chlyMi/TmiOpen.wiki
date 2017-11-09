@@ -1,9 +1,7 @@
-# 链云系统订单服务API
-
 ## 服务介绍
 
 * [公共参数](Home)
-* [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+* [注意事项](tip)
 
 ## Migration Guide
 
