@@ -66,12 +66,3 @@
 | data|String|| 返回信息 |
 | result|String|success| 状态 |
 | msg|String||  |
-
-
-
-
-
-
-#### 2.1.4 响应状态码
-
-#### 2.1.5 示例
