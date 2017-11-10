@@ -1,7 +1,7 @@
 
-接口名称：/tmsMiWeb/OrderView/createOrder
+接口名称：/tmsMiWeb/OrderView/updateOrder
 
-功能说明：用于创建链云系统订单。
+功能说明：用于修改链云系统订单。
 
 #### 2.1.2 输入参数
 
