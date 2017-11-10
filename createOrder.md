@@ -60,9 +60,6 @@
 
 |       参数    |  类型     | 默认值 |    说明  |
 |---------------|----------|----------|--------|
-| namespace|String|TmsMi| 命名空间 |
 | code|int|0| 状态码(0正常,非0异常) |
-| message|String|| 提示信息 |
-| data|String|| 返回信息 |
-| result|String|success| 状态 |
-| msg|String||  |
+| data|String|1| 新增订单成功条数|
+
