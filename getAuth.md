@@ -11,7 +11,8 @@
 
 ### **接入流程说明**
 
-#### 必填参数
+#### 鉴权必填参数
+> 每次接口调用都必须在URL后传递以下参数
 
 |    参数    |   必须 |    说明       |
 |------------|-------|---------------|
@@ -19,18 +20,18 @@
 | sign       |   是  | 签名          |
 | timeStamp  |   是  | 时间戳        |
 
-    签名生成步骤：
-                1、获取appKey、appSecret和获取当前时间戳timeStamp
-                2、将以上三个参数进行升序排列，并使用UTF-8进行编码
-                3、将排序编码过的参数进行MD5加密生成sign
+>签名(sign)生成步骤：
+>*  获取appKey、appSecret和当前时间戳timeStamp
+>*  将以上三个参数进行升序排列，并使用UTF-8进行编码
+>*  将排序编码过的参数进行MD5加密生成sign
                 
     
 
 #### 接入实例
 
-https://t2.tf56.com/tmsMiOpen/XXX?appKey=1f43bc89f2e923d6&
+>https://t2.tf56.com/tmsMiOpen/XXX?appKey=1f43bc89f2e923d6&sign=695856f3938ffceb0df010e7248ab370&timeStamp=1519550178454
 
 
-在获取appKey和appSecret的前提下，接口调用
+
 
 
