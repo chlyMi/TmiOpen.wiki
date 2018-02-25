@@ -16,9 +16,5 @@
 * [状态通知](updateStatus)
 * [物流跟踪](queryTrack)
 
-* [修改订单](updateOrder)
-* [取消订单](cancelOrder)
-
-
 
 
