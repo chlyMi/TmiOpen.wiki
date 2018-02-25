@@ -17,6 +17,7 @@
 | appKey     |   是  | 应用唯一标识符 |
 | sign       |   是  | 签名          |
 | timeStamp  |   是  | 时间戳        |
+
     签名生成步骤：
                 1、获取appKey、appSecret和获取当前时间戳timeStamp
                 2、将以上三个参数进行升序排列，并使用UTF-8进行编码
