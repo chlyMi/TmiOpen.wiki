@@ -6,12 +6,12 @@
 
 ## 请求参数    
 
-| 参数名称     | 类型     | 是否必须    | 默认值     | 描述|       
-| -------- | -------| --------| ------ | ----------- |  
-| waybillNo| String | 是| | 运单号 |
-| partyId| String | 是| | 承运商ID|
-| securityCode | String | 否 | | 验证码(加密)| 
-| securityCodeQry| String | 否| | 请求验证码 |
+| 参数名称     | 类型     | 是否必须     | 说明|       
+| -------- | -------| --------|----------- |  
+| waybillNo| String | 是|运单号 |
+| partyId| String | 是|承运商ID|
+| securityCode | String | 否 |验证码(加密)| 
+| securityCodeQry| String | 否|请求验证码 |
 
 ## 响应数据
 > 参数名称     | 类型     | 是否必须     | 描述       
