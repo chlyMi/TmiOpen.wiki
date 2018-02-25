@@ -1,23 +1,14 @@
-## 接口描述  
-> 运单物流跟踪  
-> _查询该承运商下的运单的物流信息。每日超过查询的请求次数后，需校验图片验证码。_
+接口名称：/tmsMiOpen/OrderView/getTrack
+接口说明:查询该承运商下的运单的物流信息。每日超过查询的请求次数后，需校验图片验证码。_
 
-## 基本信息
-> 请求类型: HTTP  
-> 接口地址: https://t2.tf56.com/tmsMiWeb/PublicAccOrderView/qryWaybillTracks  
-> 请求方式: POST  
-> 数据类型: Content-Type:application/json; charset=UTF-8  
-> 响应类型: JSON  
-> 接口状态: 启用  
+ 
 
 ## 请求参数    
 
-> 参数名称     | 类型     | 是否必须    | 默认值     | 描述       
-> :-------- | :-------:| :--------:| :------: | :-----------:    
-> waybillNo| String | true| | 运单号 
-> partyId| String | true| | 承运商ID  
-> securityCode | String | false | | 验证码(加密) 
-> securityCodeQry| String | false | | 请求验证码 
+> 参数名称     | 类型     | 是否必须    | 默认值     | 描述|       
+> -------- | -------| --------| ------ | ----------- |  
+> waybillNo| String | 是| | 运单号 |
+
 
 ## 响应数据
 > 参数名称     | 类型     | 是否必须     | 描述       
