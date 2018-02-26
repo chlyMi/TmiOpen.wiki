@@ -1,5 +1,7 @@
 接口名称：/tmsMiOpen/OrderView/queryTrack
 
+请求方法：GET
+
 接口说明:查询该承运商下的运单的物流信息。每日超过查询的请求次数后，需校验图片验证码。
 
  
