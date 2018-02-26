@@ -1,7 +1,6 @@
 ## 服务介绍
 
 * [首页](home)
-* [介绍](introduction)
 * [公共参数](commParams)
 * [状态码](statusCode)
 * [注意事项](precautions)
