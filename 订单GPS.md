@@ -45,12 +45,12 @@ http://t2open.tf56.com/tmsMiOpen/OrderView/queryOrderGPS?appKey=458f2fe93ed5fd49
 "message": "操作成功",
 "data": 
 	{
-		"sendLongitude": 117.2431210000000,
-		"sendLatitude": "39.1132150000000",
-		"receiverLongitude": 114.2784828756737,
-		"receiverLatitude": 22.6069813375885,
-		"receiverLongitude": 114.2784828756737,
-		"currentLatitude":22.6069813375885 
+	  "sendLongitude": 117.2431210000000,
+	  "sendLatitude": "39.1132150000000",
+          "receiverLongitude": 114.2784828756737,
+	  "receiverLatitude": 22.6069813375885,
+	  "receiverLongitude": 114.2784828756737,
+	  "currentLatitude":22.6069813375885 
 	}
 }
 </code></pre>
